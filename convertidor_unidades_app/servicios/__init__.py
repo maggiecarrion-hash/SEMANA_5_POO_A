@@ -1,0 +1,1 @@
+"""Servicios: lógica de conversión, estrategias y repositorio en memoria."""

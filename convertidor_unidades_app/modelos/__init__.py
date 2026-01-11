@@ -1,0 +1,1 @@
+"""Modelos del dominio (estructuras de datos del mundo real)."""
